@@ -1,4 +1,4 @@
-In this Wiki we want to give you not only an overview of the CovidCode-UI but also of the Swiss governmental system (Swiss Proximity-Tracing-System - PTS) with regard to the DP3T project (https://github.com/DP-3T/) in general as described in the ordinancy of the 13.05.2020 (https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-79103.html).
+In this Wiki we want to give you not only an overview of the CovidCode-UI but also of the Swiss governmental system (Swiss Proximity-Tracing-System - PTS) with regard to the DP3T project (https://github.com/DP-3T/) in general as described in the ordinance of the 13.05.2020 (https://www.admin.ch/gov/de/start/dokumentation/medienmitteilungen.msg-id-79103.html).
 
 Here we also describe how the developer community will work for the two repositories in context of the PTS - CovidCode-UI and CovidCode-Service.
 
