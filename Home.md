@@ -8,7 +8,7 @@ The Wiki includes the following parts:
 
 [UI](https://github.com/admin-ch/CovidCode-UI/wiki/UI)
 
-[Community](https://github.com/admin-ch/CovidCode-UI/wiki/Community)
+[Community](https://github.com/admin-ch/CovidCode-UI/wiki/Community-(WIP))
 
 
 
