@@ -16,4 +16,4 @@ SSZ = Shared Server Zone
 
 The general flow between the black and the red system is shown in the following diagram:
 
-[[/images/authcode_flow.png]]
+[[/images/authcode_flow_v2.png]]
